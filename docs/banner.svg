@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="290" viewBox="0 0 900 290" role="img" aria-label="BAPPS: scan, face match, checks, decision, gate, with an officer review branch">
+<rect width="900" height="290" rx="14" fill="#12152B"/>
+<text x="44" y="68" text-anchor="start" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="46" font-weight="700" fill="#ECEEFA">BAPPS</text>
+<text x="46" y="100" text-anchor="start" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" font-weight="400" fill="#A6ABCB">Biometric Aviation Passenger Processing System</text>
+<path d="M80 165H820" stroke="#ECEEFA" stroke-width="4"/>
+<path d="M260 165C310 165 300 232 355 232H640C695 232 685 165 740 165" fill="none" stroke="#F472B6" stroke-width="3"/>
+<circle cx="80" cy="165" r="11" fill="#12152B" stroke="#A78BFA" stroke-width="4"/>
+<text x="80" y="142" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#A78BFA">Scan</text>
+<circle cx="260" cy="165" r="11" fill="#12152B" stroke="#F5B84B" stroke-width="4"/>
+<text x="260" y="142" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#F5B84B">Face match</text>
+<circle cx="440" cy="165" r="11" fill="#12152B" stroke="#4FD1C5" stroke-width="4"/>
+<text x="440" y="142" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#4FD1C5">Checks</text>
+<circle cx="620" cy="165" r="11" fill="#12152B" stroke="#A78BFA" stroke-width="4"/>
+<text x="620" y="142" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#A78BFA">Decision</text>
+<circle cx="820" cy="165" r="11" fill="#12152B" stroke="#4FD1C5" stroke-width="4"/>
+<text x="820" y="142" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#4FD1C5">Gate</text>
+<circle cx="500" cy="232" r="11" fill="#12152B" stroke="#F472B6" stroke-width="4"/>
+<text x="500" y="265" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#F472B6">Officer review</text>
+<circle r="5" fill="#ECEEFA"><animateMotion dur="5s" repeatCount="indefinite" path="M80 165H820"/></circle>
+</svg>
